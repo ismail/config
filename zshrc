@@ -77,7 +77,7 @@ zstyle ':completion:*' cache-path ~/.zsh_cache
 zstyle ':completion:*' menu select
 zstyle ':completion:*' verbose yes
 
-alias ls="ls -F -v --color --show-control-chars"
+alias ls="ls -F -v --color --show-control-chars --group-directories-first"
 
 # less(1) options
 export LESS="-R"
